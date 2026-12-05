@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threat Matrix | Phishing, Online Scams &amp; Social Engineering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="topbar">
+      <a href="index.html" class="brand">CyberShield</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="threats.html" class="active">Threats</a></li>
+          <li><a href="defense.html">Defense</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="tag">|ways of attacking|</span>
+      <h1>ANATOMY OF DIGITAL DECEPTION</h1>
+      <p>
+        Inspect a phishing email breakdown, compare common scam techniques targeting students and online
+        shoppers, and examine the stages of a social engineering attack.
+      </p>
+      <div class="btn-row">
+        <a href="#phishing" class="btn btn-line">01 • Phishing Email</a>
+        <a href="#online-scams" class="btn btn-line">02 • Online Scams</a>
+        <a href="#social-engineering" class="btn btn-line">03 • Attack Lifecycle</a>
+      </div>
+    </section>
+
+    <section id="phishing">
+      <div class="section-head">
+        <span class="tag">|01 phishing analysis|</span>
+        <h2>EXAMPLE: SPOTTING A PHISHING EMAIL</h2>
+      </div>
+
+      <div class="cards-2">
+        <div class="sample-mail">
+          <div class="mail-top">
+            <p><strong>From:</strong> IT Helpdesk &lt;<span class="bad">admin@univ-verify-alert.xyz</span>&gt;</p>
+            <p><strong>Subject:</strong> <span class="bad">URGENT: Account Deletion in 2 Hours</span></p>
+          </div>
+          <p><span class="bad">Dear Student User,</span></p>
+          <p>
+            Irregular activity was found on your student account. Verify your password and OTP within
+            <span class="bad">2 hours</span> or your account will be deleted.
+          </p>
+          <p>Confirm here: <span class="bad">http://tinyurl.com/campus-check</span></p>
+        </div>
+
+        <div class="card warning">
+          <span class="mini-label">RED FLAGS TO WATCH FOR</span>
+          <h3>Why This Email Is Fake</h3>
+          <ul class="list">
+            <li><strong>Suspicious Domain:</strong> Uses <code>.xyz</code> instead of an official <code>.edu.ph</code> domain.</li>
+            <li><strong>Generic Greeting:</strong> Says "Dear Student User" instead of your real name.</li>
+            <li><strong>Fake Deadline:</strong> Forces panic with a 2-hour threat so you click without thinking.</li>
+            <li><strong>Shortened Link &amp; OTP Ask:</strong> Real IT staff never ask for passwords or OTP codes via links.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="online-scams">
+      <div class="section-head">
+        <span class="tag">|02 scam matrix|</span>
+        <h2>COMMON ONLINE SCAM TYPES</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Scam Type</th>
+              <th>Channel</th>
+              <th>Real-World Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Spear Phishing</strong></td>
+              <td>Email</td>
+              <td>A fake email that looks like it's from your instructor, asking you to urgently download a file, but it's actually from a scammer.</td>
+            </tr>
+            <tr>
+              <td><strong>Smishing</strong></td>
+              <td>SMS Text</td>
+              <td>"Your parcel delivery failed. Update your address at [malicious-link]."</td>
+            </tr>
+            <tr>
+              <td><strong>Vishing</strong></td>
+              <td>Phone Call</td>
+              <td>Caller claims to be bank support and asks for your One-Time PIN (OTP).</td>
+            </tr>
+            <tr>
+              <td><strong>Fake Job / Task Scams</strong></td>
+              <td>Social Media</td>
+              <td>"Earn money liking videos!" asks for a deposit fee before releasing payouts.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="social-engineering">
+      <div class="section-head">
+        <span class="tag">|03 attack lifecycle|</span>
+        <h2>SOCIAL ENGINEERING ATTACK LIFECYCLE</h2>
+        <p>How attackers research targets, build trust or panic, and steal account access.</p>
+      </div>
+
+      <div class="diagram">
+        <img
+          src="https://www.dexpose.io/wp-content/uploads/2026/08/How-Social-Engineering-Attacks-Work-800x446.webp"
+          alt="Diagram illustrating how social engineering attacks work across stages"
+          class="lifecycle-img">
+        <p class="caption">Figure 1: Visual overview of how social engineering attacks operate from target research to exploitation.</p>
+      </div>
+
+      <div class="cards lifecycle-steps">
+        <article class="card">
+          <span class="mini-label">STAGE 01 • INVESTIGATION</span>
+          <h3>Target Research</h3>
+          <p>
+            Attackers gather public details from social media profiles, school pages, or leaked data to make
+            their fake message look personal and believable.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="mini-label">STAGE 02 • HOOK &amp; PRETEXT</span>
+          <h3>Building Trust or Panic</h3>
+          <p>
+            They create a believable story such as an urgent account warning, parcel issue, or prize—to
+            trigger fear, curiosity, or respect for authority.
+          </p>
+        </article>
+
+        <article class="card warning">
+          <span class="mini-label">STAGE 03 • EXPLOIT &amp; EXIT</span>
+          <h3>Stealing Access</h3>
+          <p>
+            Once the victim clicks the fake link, enters login details, or shares an OTP, the attacker
+            takes over the account and disappears without leaving a trace.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SYSTEM ALERT // ANTI-PHISHING &amp; SCAM DEFENSE PROTOCOL • Phishing, Online Scams, and Social Engineering</p>
+    <p class="members">Made by: Horcerada, Queen Sabel | Tenio, King Joshua | Hermosura, Aleah Nicole</p>
+  </footer>
+
+</body>
+
+</html>
